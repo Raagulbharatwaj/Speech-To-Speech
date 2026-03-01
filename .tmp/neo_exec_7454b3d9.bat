@@ -1,0 +1,1 @@
+mkdir data data\uploads data\outputs utils api static static\css static\js && echo SARVAM_API_KEY=your_api_key_here > .env

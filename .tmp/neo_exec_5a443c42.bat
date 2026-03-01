@@ -1,0 +1,1 @@
+call venv\Scripts\activate.bat && static_ffmpeg -h

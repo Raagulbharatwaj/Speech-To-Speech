@@ -1,0 +1,1 @@
+if not exist "venv" python -m venv venv && call venv\Scripts\activate.bat && pip install fastapi uvicorn python-multipart requests pydub python-dotenv

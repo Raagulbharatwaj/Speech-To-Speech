@@ -1,0 +1,1 @@
+dir data\uploads data\outputs && call venv\Scripts\activate.bat && python -c "import uvicorn; from main import app; import threading, time, os; threading.Thread(target=lambda: (time.sleep(5), os._exit(0)), daemon=True).start(); uvicorn.run(app, host='127.0.0.1', port=8000)"

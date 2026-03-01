@@ -1,0 +1,1 @@
+type "g:\NEO Projects\Speech to Text\Speech To Speech\.gitignore"
